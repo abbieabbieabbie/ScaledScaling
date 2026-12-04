@@ -66,6 +66,7 @@ GameObject:
   - component: {fileID: 5208773890760251067}
   - component: {fileID: 3950878301775749730}
   - component: {fileID: 7071632652880360580}
+  - component: {fileID: -9085878353978240148}
   m_Layer: 0
   m_Name: player
   m_TagString: Player
@@ -293,7 +294,30 @@ MonoBehaviour:
   player: {fileID: 5275349264899570205}
   goldenBug: {fileID: 7543631223410897852, guid: f266d7388b44be041bad0764af7b6d2f, type: 3}
   winGUI: {fileID: 5952021290768786578, guid: b8a7b00cb9ecf9a42bcf70384d4cd7c0, type: 3}
+  enemyManager: {fileID: 7266704697660505568, guid: b4aeda3028ef0a5458c30ea0af0941fc, type: 3}
   won: 0
+--- !u!95 &-9085878353978240148
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 359751680369114435}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f88ec69ac4acfe3498453ceb1dfd9290, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1232588210061117692
 GameObject:
   m_ObjectHideFlags: 0

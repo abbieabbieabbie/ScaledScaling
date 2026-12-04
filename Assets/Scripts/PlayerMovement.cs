@@ -33,7 +33,7 @@ public class PlayerMovement : MonoBehaviour
             }
             else
             {
-                movement = new Vector3(0, 0, 0);
+                movement = Vector3.zero;
             }
         } else
         {
