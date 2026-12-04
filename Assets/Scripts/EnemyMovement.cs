@@ -4,7 +4,8 @@ using UnityEngine;
 
 public class EnemyMovement : MonoBehaviour
 {
-    float speed = 3f;
+    public Vector3 spawnPos;
+    float speed = -3f;
     int direction = -1;
     Rigidbody2D rb;
     public Vector3 boxSize;
@@ -42,5 +43,16 @@ public class EnemyMovement : MonoBehaviour
 
             return false;
         }
+    }
+    void OnCollisionEnter2D(Collision2D other)
+    {
+        if(other.gameObject.layer == 6 && other.contacts[0].normal == Vector2.up)
+        {
+            direction *= -1;
+        }
+    }
+    public void Respawn()
+    {
+        transform.position = spawnPos;
     }
 }

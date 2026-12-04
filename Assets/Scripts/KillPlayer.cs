@@ -12,6 +12,7 @@ public class KillPlayer : MonoBehaviour
     public PlayerMovement player;
     public GoldenBug goldenBug;
     public GameObject winGUI;
+    public EnemyMovement enemyManager;
     [HideInInspector] public bool won;
     void Start()
     {
@@ -20,6 +21,11 @@ public class KillPlayer : MonoBehaviour
     void Update()
     {
         DetectTouch();
+
+        if (Input.GetKeyDown(KeyCode.R))
+        {
+            Death();
+        }
     }
     void DetectTouch()
     {
@@ -50,6 +56,7 @@ public class KillPlayer : MonoBehaviour
         yield return new WaitForSeconds(timer);
         winGUI.SetActive(false);
         goldenBug.Respawn();
+        enemyManager.Respawn();
         won = false;
     }
 }
