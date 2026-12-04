@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using System;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -14,10 +15,11 @@ public class PlayerMovement : MonoBehaviour
     public Sprite newSprite;
     [HideInInspector] public Vector3 movement;
     public GameManager gameManager;
+    public Animator animator;
     // Start is called before the first frame update
     void Start()
     {
-        
+        animator = GetComponent<Animator>();
     }
 
     // Update is called once per frame
@@ -40,7 +42,8 @@ public class PlayerMovement : MonoBehaviour
             transform.Translate(movement * speed * Time.deltaTime);
         }
 
-        
+        animator.SetFloat("speed",Math.Abs(movement.x));
+        animator.SetBool("grounded",isGrounded());
     }
 
     void OnDrawGizmos()
