@@ -6,6 +6,7 @@ public class GoldenBug : MonoBehaviour
 {
     [HideInInspector] public bool hasTriggered;
     public DoorBehaviour door;
+    public List<BreakBlockBehaviour> breakBlocks;
     // Start is called before the first frame update
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -21,5 +22,9 @@ public class GoldenBug : MonoBehaviour
         hasTriggered = false;
         gameObject.SetActive(true);
         door.Close();
+        foreach(BreakBlockBehaviour block in breakBlocks)
+        {
+            block.Respawn();
+        }
     }
 }

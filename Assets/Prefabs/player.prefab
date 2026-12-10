@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8364701764666079357}
   - component: {fileID: 4327068550751453263}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Trajectory
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -67,7 +67,7 @@ GameObject:
   - component: {fileID: 3950878301775749730}
   - component: {fileID: 7071632652880360580}
   - component: {fileID: -9085878353978240148}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -165,6 +165,7 @@ MonoBehaviour:
   newSprite: {fileID: 5390890305513641538, guid: e4f45197ceff46e459ee40924047af50, type: 3}
   movement: {x: 0, y: 0, z: 0}
   gameManager: {fileID: 3950878301775749730}
+  animator: {fileID: 0}
 --- !u!50 &7161903194537133199
 Rigidbody2D:
   serializedVersion: 4
@@ -252,8 +253,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   rb: {fileID: 0}
   col: {fileID: 0}
-  pangolinSprite: {fileID: -2596791480638835309, guid: 200833f0a775ff84c87520026e0d322a, type: 3}
-  newSprite: {fileID: 5390890305513641538, guid: e4f45197ceff46e459ee40924047af50, type: 3}
 --- !u!114 &3950878301775749730
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -327,7 +326,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1584756322783205874}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Dots
   m_TagString: Untagged
   m_Icon: {fileID: 0}

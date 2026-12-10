@@ -89570,6 +89570,18 @@ PrefabInstance:
       propertyPath: door
       value: 
       objectReference: {fileID: 1903943492}
+    - target: {fileID: 7543631223410897852, guid: f266d7388b44be041bad0764af7b6d2f, type: 3}
+      propertyPath: breakBlocks
+      value: 
+      objectReference: {fileID: 1996807098}
+    - target: {fileID: 7543631223410897852, guid: f266d7388b44be041bad0764af7b6d2f, type: 3}
+      propertyPath: breakBlocks.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7543631223410897852, guid: f266d7388b44be041bad0764af7b6d2f, type: 3}
+      propertyPath: 'breakBlocks.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1996807098}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -89671,7 +89683,8 @@ GameObject:
   - component: {fileID: 1996807097}
   - component: {fileID: 1996807096}
   - component: {fileID: 1996807095}
-  m_Layer: 0
+  - component: {fileID: 1996807098}
+  m_Layer: 6
   m_Name: Breakable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -89892,6 +89905,24 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1996807098
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1996807093}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fc8a4d71ee9cda4ba69edec766b6616, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  layersToCheck:
+    serializedVersion: 2
+    m_Bits: 1024
+  killCollider: {fileID: 1996807095}
+  tick: 0
+  breakBrick: {fileID: 1996807093}
 --- !u!1001 &2139554711
 PrefabInstance:
   m_ObjectHideFlags: 0
