@@ -24,7 +24,9 @@ public class timer : MonoBehaviour
             currentTime = currentTime + Time.deltaTime;
         }
         TimeSpan time = TimeSpan.FromSeconds(currentTime);
-        currentTimeText.text = time.Minutes.ToString() + ":" + time.Seconds.ToString() + ":" + time.Milliseconds.ToString();
+        currentTimeText.text = ((time.Minutes > 0) ? (time.Minutes.ToString() + ":") : "") + 
+        ((time.Seconds < 10) ? "0" : "") + time.Seconds.ToString() + "." + 
+        ((time.Milliseconds < 100) ? "0" : "") + ((time.Milliseconds < 10) ? "0" : "") + time.Milliseconds.ToString();
     }
 
     public void StartTimer(){
