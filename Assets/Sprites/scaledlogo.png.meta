@@ -130,7 +130,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      scaledlogo_0: -1087114938842820137
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
