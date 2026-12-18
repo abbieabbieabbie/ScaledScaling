@@ -7,6 +7,8 @@ public class PlayerTraj : MonoBehaviour
     [HideInInspector] public Rigidbody2D rb;
     [HideInInspector] public BoxCollider2D col;
     [HideInInspector] public Vector3 pos { get { return transform.position; }}
+    public PlayerMovement player;
+    public bool flung;
     // Start is called before the first frame update
     void Awake()
     {
@@ -17,15 +19,18 @@ public class PlayerTraj : MonoBehaviour
     public void Sling(Vector2 force)
     {
         rb.AddForce (force, ForceMode2D.Impulse);
+        player.x = 0;
     }
 
     public void ActiveRigidbody()
     {
         rb.isKinematic = false;
+        flung = true;
     }
     public void DeactiveRigidbody()
     {
         rb.velocity = Vector3.zero;
+        flung = false;
         rb.angularVelocity = 0f;
         rb.isKinematic = true;
     }

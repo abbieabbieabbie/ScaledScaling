@@ -16,32 +16,46 @@ public class PlayerMovement : MonoBehaviour
     [HideInInspector] public Vector3 movement;
     public GameManager gameManager;
     public Animator animator;
+    public Rigidbody2D playerCollider;
+    public float x;
+    public KillPlayer won;
     // Start is called before the first frame update
-    void Start()
+
+    void Awake()
     {
         animator = GetComponent<Animator>();
+        playerCollider = GetComponent<Rigidbody2D>();
+    }
+    void Start()
+    {
+        playerCollider.collisionDetectionMode = CollisionDetectionMode2D.Continuous; 
+        playerCollider.interpolation = RigidbodyInterpolation2D.Extrapolate;
     }
 
     // Update is called once per frame
     void Update()
     {
-        float x = Input.GetAxis("Horizontal");
         if (isGrounded())
         {
             if (!gameManager.isDragging)
             {
-                movement = new Vector3(x, 0, 0);
+                x = Input.GetAxis("Horizontal");
                 transform.Translate(movement * speed * Time.deltaTime);
             }
             else
             {
+                x = 0;
                 movement = Vector3.zero;
             }
         } else
+            {
+                x = 0;
+                transform.Translate(movement * speed * Time.deltaTime);
+            }
+        if (!won.won)
         {
-            transform.Translate(movement * speed * Time.deltaTime);
+            movement = new Vector3(x, 0, 0);
         }
-
         animator.SetFloat("speed",Math.Abs(movement.x));
         animator.SetBool("grounded",isGrounded());
     }

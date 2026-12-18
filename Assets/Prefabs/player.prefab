@@ -166,6 +166,9 @@ MonoBehaviour:
   movement: {x: 0, y: 0, z: 0}
   gameManager: {fileID: 3950878301775749730}
   animator: {fileID: 0}
+  playerCollider: {fileID: 7161903194537133199}
+  x: 0
+  won: {fileID: 7071632652880360580}
 --- !u!50 &7161903194537133199
 Rigidbody2D:
   serializedVersion: 4
@@ -253,6 +256,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   rb: {fileID: 0}
   col: {fileID: 0}
+  player: {fileID: 5275349264899570205}
+  flung: 0
 --- !u!114 &3950878301775749730
 MonoBehaviour:
   m_ObjectHideFlags: 0
