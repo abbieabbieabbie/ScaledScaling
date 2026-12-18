@@ -1230,6 +1230,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 461045333332875445, guid: b4aeda3028ef0a5458c30ea0af0941fc, type: 3}
+      propertyPath: m_FlipX
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1126231414966353936, guid: b4aeda3028ef0a5458c30ea0af0941fc, type: 3}
       propertyPath: m_BodyType
       value: 2
